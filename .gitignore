@@ -99,3 +99,5 @@ chok-server/config.json
 .idea/
 
 .playwright-mcp/
+agent.md
+CLAUDE.md
