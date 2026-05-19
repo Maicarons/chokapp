@@ -1,0 +1,15 @@
+[submodule "chok-admin"]
+	path = chok-admin
+	url = https://github.com/maicarons/chok-admin.git
+[submodule "chok-client"]
+	path = chok-client
+	url = https://github.com/maicarons/chok-client.git
+[submodule "chok-data"]
+	path = chok-data
+	url = https://github.com/maicarons/chok-data.git
+[submodule "chok-doc"]
+	path = chok-doc
+	url = https://github.com/maicarons/chok-doc.git
+[submodule "chok-server"]
+	path = chok-server
+	url = https://github.com/maicarons/chok-server.git
